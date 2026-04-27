@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rpm-software-management/libdnf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libdnf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libdnf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.75.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8c6bd96faeee84ccbae20ae61d57bd43309f26473e7ec14d075e350820d36105"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ccd2d13265580fbb89624077a73a75c805ccfa5b182fbacdbe6f4e6bf7c27159"
+        }
+      ],
+      "purl": "pkg:rpm/libdnf@0.75.0-1",
+      "type": "library",
+      "version": "0.75.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0a06cc9656b10518c50f230ec8f7cf0218530823f6b2f28bf164899f8d569622"
+        }
+      ],
+      "name": "libdnf-0.75.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/rpm-software-management/libdnf/archive/0.75.0/libdnf-0.75.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libdnf-0.75.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rpm-software-management/libdnf"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libdnf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libdnf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.75.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8c6bd96faeee84ccbae20ae61d57bd43309f26473e7ec14d075e350820d36105"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ccd2d13265580fbb89624077a73a75c805ccfa5b182fbacdbe6f4e6bf7c27159"
+        }
+      ],
+      "purl": "pkg:rpm/libdnf@0.75.0-1",
+      "type": "library",
+      "version": "0.75.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

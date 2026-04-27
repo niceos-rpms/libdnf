@@ -1,0 +1,126 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:rpm-software-management:libdnf:*:*:*:*:*:*:*:*",
+      "reason": "github rpm-software-management/libdnf"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libdnf:libdnf:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cmake",
+      "gcc",
+      "gettext",
+      "libsolv-devel >= 0.7.31",
+      "pkgconfig(cppunit)",
+      "pkgconfig(gio-unix-2.0) >= 2.46.0",
+      "pkgconfig(json-c)",
+      "pkgconfig(librepo) >= 1.18.0",
+      "pkgconfig(modulemd-2.0) >= 2.13.0",
+      "pkgconfig(smartcols)",
+      "pkgconfig(sqlite3)",
+      "python3-devel",
+      "python3-sphinx",
+      "rpm-devel >= 4.15.0",
+      "swig >= 3.0.12"
+    ],
+    "Obsoletes": [
+      "platform-python-hawkey < 0.75.0-1"
+    ],
+    "Requires": [
+      "libdnf(x86-64) = 0.75.0-1",
+      "libmodulemd(x86-64) >= 2.13.0",
+      "librepo(x86-64) >= 1.18.0",
+      "libsolv(x86-64) >= 0.7.31",
+      "libsolv-devel(x86-64) >= 0.7.31",
+      "python3-libdnf = 0.75.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libdnf@0.75.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ccd2d13265580fbb89624077a73a75c805ccfa5b182fbacdbe6f4e6bf7c27159",
+  "metadata_format": 2,
+  "package_dir": "libdnf",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libdnf.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libdnf-0.75.0.tar.gz",
+        "gost12": "d0e9b81be6a32a46ee5523047a3b1ea8f8bc0b153ba7835cb679dc6ee982c81e",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libdnf-0.75.0.tar.gz",
+        "remote_url": "https://github.com/rpm-software-management/libdnf/archive/0.75.0/libdnf-0.75.0.tar.gz",
+        "sha256": "0a06cc9656b10518c50f230ec8f7cf0218530823f6b2f28bf164899f8d569622",
+        "size": 1215141,
+        "token": "https://github.com/rpm-software-management/libdnf/archive/0.75.0/libdnf-0.75.0.tar.gz",
+        "wanted": "libdnf-0.75.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.75.0-1",
+    "gost12": "15251c1f748c8140bc3d5ce321ee68cf734b18df568b69f6586b713439c3bc45",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "libdnf",
+    "preprocessed_sha256": "a4f284d426b81a928c53100024bbf29cee0d11d4cb90914e9834858b2f5c269f",
+    "release": "1",
+    "sha256": "8c6bd96faeee84ccbae20ae61d57bd43309f26473e7ec14d075e350820d36105",
+    "summary": "Utilities and libraries for package management",
+    "url": "https://github.com/rpm-software-management/libdnf",
+    "version": "0.75.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "rpm-software-management/libdnf"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

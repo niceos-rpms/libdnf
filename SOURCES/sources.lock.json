@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libdnf-0.75.0.tar.gz",
+      "gost12": "d0e9b81be6a32a46ee5523047a3b1ea8f8bc0b153ba7835cb679dc6ee982c81e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libdnf-0.75.0.tar.gz",
+      "remote_url": "https://github.com/rpm-software-management/libdnf/archive/0.75.0/libdnf-0.75.0.tar.gz",
+      "sha256": "0a06cc9656b10518c50f230ec8f7cf0218530823f6b2f28bf164899f8d569622",
+      "size": 1215141,
+      "token": "https://github.com/rpm-software-management/libdnf/archive/0.75.0/libdnf-0.75.0.tar.gz",
+      "wanted": "libdnf-0.75.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libdnf",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.75.0-1",
+    "name": "libdnf",
+    "release": "1",
+    "version": "0.75.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libdnf.spec",
+    "gost12": "15251c1f748c8140bc3d5ce321ee68cf734b18df568b69f6586b713439c3bc45",
+    "preprocessed_sha256": "a4f284d426b81a928c53100024bbf29cee0d11d4cb90914e9834858b2f5c269f",
+    "sha256": "8c6bd96faeee84ccbae20ae61d57bd43309f26473e7ec14d075e350820d36105"
+  }
+}
